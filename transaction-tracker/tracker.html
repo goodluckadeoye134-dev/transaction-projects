@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin()">
+
+<header>TRANSACTIONS</header>
+
+<nav>
+<a href="index.html">Dashboard</a>
+<a href="store.html">Store</a>
+<a href="tracker.html">Tracker</a>
+<a onclick="logout()">Logout</a>
+</nav>
+
+<div class="container">
+
+<table>
+<tr>
+<th>Item</th>
+<th>Price</th>
+<th>Status</th>
+<th>Date</th>
+</tr>
+<tbody id="tracker"></tbody>
+</table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
