@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Finance App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+<h2>MyProject</h2>
+<a href="#">Dashboard</a>
+<a href="#">Transactions</a>
+<a href="#">Analytics</a>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<header>
+<h1>Finance Dashboard</h1>
+</header>
+
+<div class="cards">
+<div class="card">
+<h3>Balance</h3>
+<h2>₦<span id="balance">0</span></h2>
+</div>
+
+<div class="card income">
+<h3>Income</h3>
+<h2>₦<span id="income">0</span></h2>
+</div>
+
+<div class="card expense">
+<h3>Expense</h3>
+<h2>₦<span id="expense">0</span></h2>
+</div>
+</div>
+
+<!-- FORM -->
+<form id="form">
+
+<input 
+type="text" 
+id="text" 
+placeholder="Enter description (e.g Salary, Food)" 
+required
+>
+
+<input 
+type="number" 
+id="amount" 
+placeholder="Enter amount (+income, -expense)" 
+required
+>
+
+<button type="submit">Add Transaction</button>
+
+</form>
+<!-- LIST -->
+<ul id="list"></ul>
+
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
